@@ -80,6 +80,10 @@ An interactive Excel dashboard was built containing the following visuals:
 All visuals respond dynamically to slicer selections.
 
 ---
+![data](https://github.com/Abdulrasheed055/Global-Coffee-Market-Analysis-Production-Trade-Consumption-and-Stock-Trends-1960-2025-/blob/main/cleaning.png)
+
+
+![data](https://github.com/Abdulrasheed055/Global-Coffee-Market-Analysis-Production-Trade-Consumption-and-Stock-Trends-1960-2025-/blob/main/coffee.png)
 
 ## 📊 KPI Development (Based on Dashboard)
 
